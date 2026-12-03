@@ -32,6 +32,12 @@ jobs:
             --exclude ".github/*" \
             --exclude "infra/*" \
             --exclude "tmp/*" \
+            --exclude "_orig/*" \
+            --exclude "_build.py" \
+            --exclude "tools/*" \
+            --exclude "api/*" \
+            --exclude ".env*" \
+            --exclude "__pycache__/*" \
             --exclude "*.md" \
             --exclude "*.html" \
             --exclude "robots.txt" \
@@ -52,6 +58,9 @@ jobs:
           aws s3 sync . s3://${{ secrets.S3_BUCKET_NAME || 'iresglobal.com' }} \
             --exclude "*" \
             --include "*.html" \
+            --exclude "_orig/*" \
+            --exclude "tmp/*" \
+            --exclude "tools/*" \
             --cache-control "public, max-age=0, must-revalidate"
 
       - name: Invalidate CloudFront Cache (Optional)

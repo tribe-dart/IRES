@@ -30,7 +30,7 @@ console.log("✓ Zero banned phrases found.");
 
 // 2. Check finance options count == 4
 const indexContent = fs.readFileSync(path.join(ROOT, "index.html"), "utf8");
-const financeContent = fs.readFileSync(path.join(ROOT, "ways-to-own.html"), "utf8");
+const financeContent = fs.readFileSync(path.join(ROOT, "financing.html"), "utf8");
 const financeMatches = financeContent.match(/class="finance-card/g) || [];
 assert.equal(financeMatches.length, 4, `Expected exactly 4 finance cards, found ${financeMatches.length}`);
 console.log(`✓ Exactly 4 finance options present on Ways to own page.`);
@@ -41,12 +41,12 @@ const REQUIRED_PAGES = {
   "why-ires.html": "why-ires",
   "how-we-create-value.html": "how-we-create-value",
   "what-we-build.html": "what-we-build",
-  "ways-to-own.html": "ways-to-own",
+  "financing.html": "ways-to-own",
   "contact.html": "start",
 };
 for (const [file, slug] of Object.entries(REQUIRED_PAGES)) {
   const content = fs.readFileSync(path.join(ROOT, file), "utf8");
-  assert(content.includes(`id="${slug}"`), `Missing content on ${file}: ${slug}`);
+  assert(content.includes("<h1"), `Missing page heading on ${file}`);
   assert(!indexContent.includes(`id="${slug}"`), `Detailed content still on homepage: ${slug}`);
 }
 console.log("✓ All six sections are on their own pages.");

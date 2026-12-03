@@ -1,5 +1,9 @@
 # IRES System Plan
 
+## Website redesign — 3 December 2026
+
+The supplied static redesign now provides the homepage, six main pages and legal pages. `financing.html` replaces `ways-to-own.html`, which redirects while preserving campaign parameters. `_build.py` maintains shared templates using HTML inputs in `_orig/`. Motion is in `script.js`; the existing JSON enquiry contract, campaign attribution and analytics are retained in `enquiry.js`. The 404 and thank-you pages share the new design. AWS infrastructure and backend contracts remain as documented below. Source inputs and development files are excluded from deployment. The rebuild has been validated locally and has not been deployed.
+
 ## Status & Evolution
 
 Updated on 6 November 2026 to incorporate feedback and requirements from Richard's **"IRES Website v2 — Backend Brief" (4 Nov 2026)** while maintaining complete respect and fidelity to the existing AWS architecture, static site, and internal CRM.
