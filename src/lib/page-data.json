@@ -1,0 +1,863 @@
+{
+  "index": {
+    "title": "Rammed Earth Homes & Construction in Ghana | IRES",
+    "description": "Build your rammed earth home in Ghana with IRES. One team for construction, solar power, water, sanitation, design and flexible finance. Based in Accra.",
+    "canonical": "https://iresglobal.com/",
+    "schema": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "HomeAndConstructionBusiness",
+          "@id": "https://iresglobal.com/#business",
+          "name": "Innovative Rammed Earth Solutions",
+          "alternateName": "IRES",
+          "url": "https://iresglobal.com/",
+          "logo": "https://iresglobal.com/assets/logo/Ires-logo.png",
+          "image": "https://iresglobal.com/assets/img/og.png",
+          "description": "Rammed earth homes and developments in Ghana, complete with solar power, water, sanitation, design and finance.",
+          "telephone": "+233209669000",
+          "email": "contact@iresglobal.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Accra",
+            "addressCountry": "GH"
+          },
+          "areaServed": {
+            "@type": "Country",
+            "name": "Ghana"
+          },
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "IRES building services",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Rammed earth construction"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Solar power systems"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Borehole drilling, water storage and pumping"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Biodigester sanitation"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Architecture, engineering and master planning"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Interiors, furnishing and landscaping"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Sustainable community developments"
+                }
+              }
+            ]
+          },
+          "sameAs": ["https://wa.me/233209669000"]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://iresglobal.com/#website",
+          "url": "https://iresglobal.com/",
+          "name": "IRES",
+          "alternateName": "Innovative Rammed Earth Solutions",
+          "inLanguage": "en-GH",
+          "publisher": {
+            "@id": "https://iresglobal.com/#business"
+          }
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://iresglobal.com/#webpage",
+          "url": "https://iresglobal.com/",
+          "name": "Rammed Earth Homes & Construction in Ghana | IRES",
+          "description": "Build your rammed earth home in Ghana with IRES. One team for construction, solar power, water, sanitation, design and flexible finance. Based in Accra.",
+          "inLanguage": "en-GH",
+          "isPartOf": {
+            "@id": "https://iresglobal.com/#website"
+          },
+          "about": {
+            "@id": "https://iresglobal.com/#business"
+          },
+          "primaryImageOfPage": {
+            "@type": "ImageObject",
+            "url": "https://iresglobal.com/assets/img/og.png",
+            "width": 1200,
+            "height": 630
+          }
+        }
+      ]
+    },
+    "noindex": false
+  },
+  "why-ires": {
+    "title": "Why IRES? | Rammed Earth Homes in Ghana",
+    "description": "Discover the benefits of engineered rammed earth and how IRES solves the challenges of building a home in Ghana.",
+    "canonical": "https://iresglobal.com/why-ires.html",
+    "schema": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "HomeAndConstructionBusiness",
+          "@id": "https://iresglobal.com/#business",
+          "name": "Innovative Rammed Earth Solutions",
+          "alternateName": "IRES",
+          "url": "https://iresglobal.com/",
+          "logo": "https://iresglobal.com/assets/logo/Ires-logo.png",
+          "image": "https://iresglobal.com/assets/img/og.png",
+          "description": "Rammed earth homes and developments in Ghana, complete with solar power, water, sanitation, design and finance.",
+          "telephone": "+233209669000",
+          "email": "contact@iresglobal.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Accra",
+            "addressCountry": "GH"
+          },
+          "areaServed": {
+            "@type": "Country",
+            "name": "Ghana"
+          },
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "IRES building services",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Rammed earth construction"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Solar power systems"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Borehole drilling, water storage and pumping"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Biodigester sanitation"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Architecture, engineering and master planning"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Interiors, furnishing and landscaping"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Sustainable community developments"
+                }
+              }
+            ]
+          },
+          "sameAs": ["https://wa.me/233209669000"]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://iresglobal.com/#website",
+          "url": "https://iresglobal.com/",
+          "name": "IRES",
+          "alternateName": "Innovative Rammed Earth Solutions",
+          "inLanguage": "en-GH",
+          "publisher": {
+            "@id": "https://iresglobal.com/#business"
+          }
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://iresglobal.com/why-ires.html#webpage",
+          "url": "https://iresglobal.com/why-ires.html",
+          "name": "Why IRES? | Rammed Earth Homes in Ghana",
+          "description": "Discover the benefits of engineered rammed earth and how IRES solves the challenges of building a home in Ghana.",
+          "inLanguage": "en-GH",
+          "isPartOf": {
+            "@id": "https://iresglobal.com/#website"
+          },
+          "about": {
+            "@id": "https://iresglobal.com/#business"
+          },
+          "primaryImageOfPage": {
+            "@type": "ImageObject",
+            "url": "https://iresglobal.com/assets/img/og.png",
+            "width": 1200,
+            "height": 630
+          }
+        }
+      ]
+    },
+    "noindex": false
+  },
+  "how-we-create-value": {
+    "title": "How We Create Value | IRES",
+    "description": "Explore IRES construction, solar energy, water, sanitation, design, interiors and landscaping, delivered by one accountable team.",
+    "canonical": "https://iresglobal.com/how-we-create-value.html",
+    "schema": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "HomeAndConstructionBusiness",
+          "@id": "https://iresglobal.com/#business",
+          "name": "Innovative Rammed Earth Solutions",
+          "alternateName": "IRES",
+          "url": "https://iresglobal.com/",
+          "logo": "https://iresglobal.com/assets/logo/Ires-logo.png",
+          "image": "https://iresglobal.com/assets/img/og.png",
+          "description": "Rammed earth homes and developments in Ghana, complete with solar power, water, sanitation, design and finance.",
+          "telephone": "+233209669000",
+          "email": "contact@iresglobal.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Accra",
+            "addressCountry": "GH"
+          },
+          "areaServed": {
+            "@type": "Country",
+            "name": "Ghana"
+          },
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "IRES building services",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Rammed earth construction"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Solar power systems"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Borehole drilling, water storage and pumping"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Biodigester sanitation"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Architecture, engineering and master planning"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Interiors, furnishing and landscaping"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Sustainable community developments"
+                }
+              }
+            ]
+          },
+          "sameAs": ["https://wa.me/233209669000"]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://iresglobal.com/#website",
+          "url": "https://iresglobal.com/",
+          "name": "IRES",
+          "alternateName": "Innovative Rammed Earth Solutions",
+          "inLanguage": "en-GH",
+          "publisher": {
+            "@id": "https://iresglobal.com/#business"
+          }
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://iresglobal.com/how-we-create-value.html#webpage",
+          "url": "https://iresglobal.com/how-we-create-value.html",
+          "name": "How We Create Value | IRES",
+          "description": "Explore IRES construction, solar energy, water, sanitation, design, interiors and landscaping, delivered by one accountable team.",
+          "inLanguage": "en-GH",
+          "isPartOf": {
+            "@id": "https://iresglobal.com/#website"
+          },
+          "about": {
+            "@id": "https://iresglobal.com/#business"
+          },
+          "primaryImageOfPage": {
+            "@type": "ImageObject",
+            "url": "https://iresglobal.com/assets/img/og.png",
+            "width": 1200,
+            "height": 630
+          }
+        }
+      ]
+    },
+    "noindex": false
+  },
+  "what-we-build": {
+    "title": "What We Build | IRES",
+    "description": "Explore rammed earth homes, commercial and institutional buildings, and sustainable community developments with IRES.",
+    "canonical": "https://iresglobal.com/what-we-build.html",
+    "schema": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "HomeAndConstructionBusiness",
+          "@id": "https://iresglobal.com/#business",
+          "name": "Innovative Rammed Earth Solutions",
+          "alternateName": "IRES",
+          "url": "https://iresglobal.com/",
+          "logo": "https://iresglobal.com/assets/logo/Ires-logo.png",
+          "image": "https://iresglobal.com/assets/img/og.png",
+          "description": "Rammed earth homes and developments in Ghana, complete with solar power, water, sanitation, design and finance.",
+          "telephone": "+233209669000",
+          "email": "contact@iresglobal.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Accra",
+            "addressCountry": "GH"
+          },
+          "areaServed": {
+            "@type": "Country",
+            "name": "Ghana"
+          },
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "IRES building services",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Rammed earth construction"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Solar power systems"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Borehole drilling, water storage and pumping"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Biodigester sanitation"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Architecture, engineering and master planning"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Interiors, furnishing and landscaping"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Sustainable community developments"
+                }
+              }
+            ]
+          },
+          "sameAs": ["https://wa.me/233209669000"]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://iresglobal.com/#website",
+          "url": "https://iresglobal.com/",
+          "name": "IRES",
+          "alternateName": "Innovative Rammed Earth Solutions",
+          "inLanguage": "en-GH",
+          "publisher": {
+            "@id": "https://iresglobal.com/#business"
+          }
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://iresglobal.com/what-we-build.html#webpage",
+          "url": "https://iresglobal.com/what-we-build.html",
+          "name": "What We Build | IRES",
+          "description": "Explore rammed earth homes, commercial and institutional buildings, and sustainable community developments with IRES.",
+          "inLanguage": "en-GH",
+          "isPartOf": {
+            "@id": "https://iresglobal.com/#website"
+          },
+          "about": {
+            "@id": "https://iresglobal.com/#business"
+          },
+          "primaryImageOfPage": {
+            "@type": "ImageObject",
+            "url": "https://iresglobal.com/assets/img/og.png",
+            "width": 1200,
+            "height": 630
+          }
+        }
+      ]
+    },
+    "noindex": false
+  },
+  "financing": {
+    "title": "Financing | IRES",
+    "description": "Explore developer finance, interest-free payment plans, milestone billing and mortgages with banking partners for your IRES home.",
+    "canonical": "https://iresglobal.com/financing.html",
+    "schema": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "HomeAndConstructionBusiness",
+          "@id": "https://iresglobal.com/#business",
+          "name": "Innovative Rammed Earth Solutions",
+          "alternateName": "IRES",
+          "url": "https://iresglobal.com/",
+          "logo": "https://iresglobal.com/assets/logo/Ires-logo.png",
+          "image": "https://iresglobal.com/assets/img/og.png",
+          "description": "Rammed earth homes and developments in Ghana, complete with solar power, water, sanitation, design and finance.",
+          "telephone": "+233209669000",
+          "email": "contact@iresglobal.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Accra",
+            "addressCountry": "GH"
+          },
+          "areaServed": {
+            "@type": "Country",
+            "name": "Ghana"
+          },
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "IRES building services",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Rammed earth construction"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Solar power systems"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Borehole drilling, water storage and pumping"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Biodigester sanitation"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Architecture, engineering and master planning"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Interiors, furnishing and landscaping"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Sustainable community developments"
+                }
+              }
+            ]
+          },
+          "sameAs": ["https://wa.me/233209669000"]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://iresglobal.com/#website",
+          "url": "https://iresglobal.com/",
+          "name": "IRES",
+          "alternateName": "Innovative Rammed Earth Solutions",
+          "inLanguage": "en-GH",
+          "publisher": {
+            "@id": "https://iresglobal.com/#business"
+          }
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://iresglobal.com/financing.html#webpage",
+          "url": "https://iresglobal.com/financing.html",
+          "name": "Financing | IRES",
+          "description": "Explore developer finance, interest-free payment plans, milestone billing and mortgages with banking partners for your IRES home.",
+          "inLanguage": "en-GH",
+          "isPartOf": {
+            "@id": "https://iresglobal.com/#website"
+          },
+          "about": {
+            "@id": "https://iresglobal.com/#business"
+          },
+          "primaryImageOfPage": {
+            "@type": "ImageObject",
+            "url": "https://iresglobal.com/assets/img/og.png",
+            "width": 1200,
+            "height": 630
+          }
+        }
+      ]
+    },
+    "noindex": false
+  },
+  "about": {
+    "title": "About IRES | Innovative Rammed Earth Solutions",
+    "description": "Meet IRES and discover our values, engineering approach and the heritage of earth building in Ghana and beyond.",
+    "canonical": "https://iresglobal.com/about.html",
+    "schema": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "HomeAndConstructionBusiness",
+          "@id": "https://iresglobal.com/#business",
+          "name": "Innovative Rammed Earth Solutions",
+          "alternateName": "IRES",
+          "url": "https://iresglobal.com/",
+          "logo": "https://iresglobal.com/assets/logo/Ires-logo.png",
+          "image": "https://iresglobal.com/assets/img/og.png",
+          "description": "Rammed earth homes and developments in Ghana, complete with solar power, water, sanitation, design and finance.",
+          "telephone": "+233209669000",
+          "email": "contact@iresglobal.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Accra",
+            "addressCountry": "GH"
+          },
+          "areaServed": {
+            "@type": "Country",
+            "name": "Ghana"
+          },
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "IRES building services",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Rammed earth construction"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Solar power systems"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Borehole drilling, water storage and pumping"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Biodigester sanitation"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Architecture, engineering and master planning"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Interiors, furnishing and landscaping"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Sustainable community developments"
+                }
+              }
+            ]
+          },
+          "sameAs": ["https://wa.me/233209669000"]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://iresglobal.com/#website",
+          "url": "https://iresglobal.com/",
+          "name": "IRES",
+          "alternateName": "Innovative Rammed Earth Solutions",
+          "inLanguage": "en-GH",
+          "publisher": {
+            "@id": "https://iresglobal.com/#business"
+          }
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://iresglobal.com/about.html#webpage",
+          "url": "https://iresglobal.com/about.html",
+          "name": "About IRES | Innovative Rammed Earth Solutions",
+          "description": "Meet IRES and discover our values, engineering approach and the heritage of earth building in Ghana and beyond.",
+          "inLanguage": "en-GH",
+          "isPartOf": {
+            "@id": "https://iresglobal.com/#website"
+          },
+          "about": {
+            "@id": "https://iresglobal.com/#business"
+          },
+          "primaryImageOfPage": {
+            "@type": "ImageObject",
+            "url": "https://iresglobal.com/assets/img/og.png",
+            "width": 1200,
+            "height": 630
+          }
+        }
+      ]
+    },
+    "noindex": false
+  },
+  "contact": {
+    "title": "Contact IRES | Start Your Build",
+    "description": "Tell IRES about your land and your plans. Contact our team in Accra, Ghana, to start your rammed earth home or development.",
+    "canonical": "https://iresglobal.com/contact.html",
+    "schema": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "HomeAndConstructionBusiness",
+          "@id": "https://iresglobal.com/#business",
+          "name": "Innovative Rammed Earth Solutions",
+          "alternateName": "IRES",
+          "url": "https://iresglobal.com/",
+          "logo": "https://iresglobal.com/assets/logo/Ires-logo.png",
+          "image": "https://iresglobal.com/assets/img/og.png",
+          "description": "Rammed earth homes and developments in Ghana, complete with solar power, water, sanitation, design and finance.",
+          "telephone": "+233209669000",
+          "email": "contact@iresglobal.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Accra",
+            "addressCountry": "GH"
+          },
+          "areaServed": {
+            "@type": "Country",
+            "name": "Ghana"
+          },
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "IRES building services",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Rammed earth construction"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Solar power systems"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Borehole drilling, water storage and pumping"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Biodigester sanitation"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Architecture, engineering and master planning"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Interiors, furnishing and landscaping"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Sustainable community developments"
+                }
+              }
+            ]
+          },
+          "sameAs": ["https://wa.me/233209669000"]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://iresglobal.com/#website",
+          "url": "https://iresglobal.com/",
+          "name": "IRES",
+          "alternateName": "Innovative Rammed Earth Solutions",
+          "inLanguage": "en-GH",
+          "publisher": {
+            "@id": "https://iresglobal.com/#business"
+          }
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://iresglobal.com/contact.html#webpage",
+          "url": "https://iresglobal.com/contact.html",
+          "name": "Contact IRES | Start Your Build",
+          "description": "Tell IRES about your land and your plans. Contact our team in Accra, Ghana, to start your rammed earth home or development.",
+          "inLanguage": "en-GH",
+          "isPartOf": {
+            "@id": "https://iresglobal.com/#website"
+          },
+          "about": {
+            "@id": "https://iresglobal.com/#business"
+          },
+          "primaryImageOfPage": {
+            "@type": "ImageObject",
+            "url": "https://iresglobal.com/assets/img/og.png",
+            "width": 1200,
+            "height": 630
+          }
+        }
+      ]
+    },
+    "noindex": false
+  },
+  "privacy": {
+    "title": "Privacy Policy | IRES",
+    "description": "Innovative Rammed Earth Solutions, Accra, Ghana.",
+    "canonical": "https://iresglobal.com/privacy.html",
+    "schema": null,
+    "noindex": false
+  },
+  "cookie-policy": {
+    "title": "Cookie Policy | IRES",
+    "description": "Innovative Rammed Earth Solutions, Accra, Ghana.",
+    "canonical": "https://iresglobal.com/cookie-policy.html",
+    "schema": null,
+    "noindex": false
+  },
+  "thank-you": {
+    "title": "Thank You | IRES",
+    "description": "Innovative Rammed Earth Solutions, Accra, Ghana.",
+    "canonical": "https://iresglobal.com/thank-you.html",
+    "schema": null,
+    "noindex": true
+  },
+  "404": {
+    "title": "Page Not Found | IRES",
+    "description": "Innovative Rammed Earth Solutions, Accra, Ghana.",
+    "canonical": "https://iresglobal.com/404.html",
+    "schema": null,
+    "noindex": true
+  }
+}

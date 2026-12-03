@@ -1,40 +1,55 @@
 # IRES website
 
-Static HTML, CSS and JavaScript rebuilt from the supplied IRES redesign. The existing AWS hosting and enquiry API are retained.
+Next.js App Router application written in TypeScript and React. The existing design, photography, desktop text alignment and backend API contracts are preserved.
 
-## Preview
+## Development
 
-```powershell
-python -m http.server 4317 --bind 127.0.0.1
-```
-
-Open http://127.0.0.1:4317. No dependency installation is required.
-
-## Edit and rebuild
-
-Edit `_build.py` for shared navigation, page content and metadata, then run:
+Requires Node.js 22 or later.
 
 ```powershell
-python _build.py
+npm ci
+npm run dev
 ```
 
-The generator rewrites the home, six main pages, legal pages, Financing redirect, 404 and thank-you pages. `_orig/` contains HTML inputs for metadata, legal copy and the form. It is source material and is excluded from deployment. Edit `styles.css` for appearance, `script.js` for motion and navigation, and `enquiry.js` for the enquiry API, analytics and campaign attribution.
+Open http://127.0.0.1:3000. Both clean development routes and the existing `.html` links work in development.
 
-The enquiry form uses the existing JSON API, consent version, honeypot and error/fallback behavior. It is connected; a real submission sends an enquiry to IRES. Development tests mock the API and do not create leads.
+## Source
 
-`financing.html` replaces `ways-to-own.html`. Legacy homepage bookmarks and the old finance page preserve campaign parameters when JavaScript is enabled.
+- `src/app/`: native TSX pages, root layout and global design system.
+- `src/components/`: shared header, footer, calls to action, React form and motion lifecycle.
+- `src/lib/enquiry.ts`: typed enquiry payload, validation and API response handling.
+- `src/lib/navigation.ts`: campaign attribution and legacy bookmark destinations.
+- `src/lib/page-data.json`: preserved SEO metadata and structured data.
+- `public/`: images, brand assets, sitemap, robots and security files.
+- `tests/`: API contract and navigation tests using mocked network responses.
 
-## Checks
+Page content is maintained directly in TSX. The Python HTML generator and standalone browser scripts have been removed.
+
+## Verify and build
 
 ```powershell
-node tools/test-suite.js
-node tools/guardrail-check.js
-node tools/test-enquiry-validation.js
-node tools/test-enquiry-form.mjs
+npm run typecheck
+npm test
+npm run build
+npm run check:export
 ```
 
-Photography is illustrative reference photography, not a claim that the buildings shown are IRES projects. Motion libraries are self-hosted in `assets/vendor/`; fonts load from Google Fonts. Reduced motion and unavailable animation libraries use static content.
+The production build creates `out/`. To inspect the exact deployment locally:
+
+```powershell
+python -m http.server 4317 --bind 127.0.0.1 --directory out
+```
+
+Next.js static export produces `.html` pages compatible with the existing S3 hosting and bookmarks. The app uses React components and bundled TypeScript; generated HTML is build output only. No Node.js server is needed on AWS.
+
+## Backend contracts
+
+Enquiries still use JSON POST to `https://2s128tbbya.execute-api.eu-west-1.amazonaws.com/enquiries`. The payload fields, consent version `2026-11-v1`, honeypot and UTM data remain intact. The React form preserves validation, success focus, server field errors, rate limiting and WhatsApp fallback. Tests never send a real enquiry.
+
+Email confirmation still uses POST to `https://api-crm.iresglobal.com/api/auth/confirm` with credentials included. Public signup remains closed, and the account route redirects home. Infrastructure and backend code remain in `infra/` and `api/` and are not changed by this migration.
 
 ## Deployment
 
-The existing GitHub Actions workflow deploys to AWS on pushes to `main` or manual dispatch. Rebuild and run checks before publishing. Source inputs, development tools, infrastructure and environment files are excluded from the website upload. This rebuild does not deploy or change AWS resources.
+The GitHub Actions workflow installs locked dependencies, checks TypeScript and contracts, builds Next.js, validates the export, and uploads only `out/` to the existing S3 bucket. Fingerprinted Next.js assets receive immutable caching; pages and crawling files revalidate. Existing hashed chunks are retained for visitors with open pages.
+
+Fonts load from Google Fonts. GSAP and Lenis are bundled from npm, with reduced-motion and readable static fallbacks. Photography is illustrative reference photography, not a claim that the buildings shown are IRES projects.

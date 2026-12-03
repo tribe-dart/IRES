@@ -1,5 +1,9 @@
 # IRES System Plan
 
+## Current frontend — Next.js migration, 3 December 2026
+
+The frontend is now a Next.js App Router application with strict TypeScript, native TSX pages and shared React components. `npm run build` exports production pages to `out/`, retaining the existing `.html` URLs on S3. The deployment workflow validates and uploads this build output only. The previous Python generator and standalone HTML/JavaScript frontend are superseded. Enquiry and email-confirmation endpoints, consent version and backend infrastructure are unchanged. The React enquiry form and typed API client replace DOM-based submission handlers. The historical implementation details below document the backend contracts and earlier frontend versions.
+
 ## Website redesign — 3 December 2026
 
 The supplied static redesign now provides the homepage, six main pages and legal pages. `financing.html` replaces `ways-to-own.html`, which redirects while preserving campaign parameters. `_build.py` maintains shared templates using HTML inputs in `_orig/`. Motion is in `script.js`; the existing JSON enquiry contract, campaign attribution and analytics are retained in `enquiry.js`. The 404 and thank-you pages share the new design. AWS infrastructure and backend contracts remain as documented below. Source inputs and development files are excluded from deployment. The rebuild has been validated locally and has not been deployed.
