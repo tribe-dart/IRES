@@ -302,7 +302,7 @@ main { display: block; }
 /* ---------- Statement (scroll-filled words) ---------- */
 .statement { font-family: var(--font-display); font-weight: 800; font-stretch: 125%; font-variation-settings: "wdth" 125; font-size: clamp(1.9rem, 1rem + 3.6vw, 4rem); line-height: 1.06; letter-spacing: -0.035em; color: var(--ink); max-width: 20ch; margin: 0; }
 .statement .fw { color: var(--dim); opacity: .45; }
-.statement-wrap { display: grid; grid-template-columns: 1.5fr 1fr; gap: clamp(2rem, 1rem + 5vw, 6rem); align-items: end; }
+.statement-wrap { display: grid; grid-template-columns: 1.5fr 1fr; gap: clamp(2rem, 1rem + 5vw, 6rem); align-items: center; }
 .statement-side p { color: var(--text); font-size: 1.04rem; }
 .statement-media { margin: clamp(3rem, 2rem + 3vw, 5rem) 0 0; position: relative; border-radius: var(--radius); overflow: hidden; height: clamp(280px, 40vw, 560px); }
 .statement-media img { width: 100%; height: 125%; object-fit: cover; }
