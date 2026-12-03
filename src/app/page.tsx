@@ -50,7 +50,7 @@ export default function Page() {
                   <li>{"Complete"}</li>
                 </ul>
                 <div className="btn-row on-dark" data-intro="">
-                  <a className="btn btn-primary" href="/contact.html">
+                  <a className="btn btn-primary" href="/contact/">
                     {"Let’s build your home "}
                     <span className="arr">
                       <svg
@@ -68,7 +68,7 @@ export default function Page() {
                       </svg>
                     </span>
                   </a>
-                  <a className="btn btn-ghost" href="/what-we-build.html">
+                  <a className="btn btn-ghost" href="/what-we-build/">
                     {"See what we build"}
                   </a>
                 </div>
@@ -77,11 +77,7 @@ export default function Page() {
                 <p className="eyebrow" data-intro="">
                   {"What we build"}
                 </p>
-                <a
-                  className="glass-card"
-                  href="/what-we-build.html"
-                  data-intro=""
-                >
+                <a className="glass-card" href="/what-we-build/" data-intro="">
                   <div>
                     <span className="num">{"01 / 03"}</span>
                     <h3>{"Residential"}</h3>
@@ -102,11 +98,7 @@ export default function Page() {
                     </picture>
                   </span>
                 </a>
-                <a
-                  className="glass-card"
-                  href="/what-we-build.html"
-                  data-intro=""
-                >
+                <a className="glass-card" href="/what-we-build/" data-intro="">
                   <div>
                     <span className="num">{"02 / 03"}</span>
                     <h3>{"Commercial & institutional"}</h3>
@@ -127,11 +119,7 @@ export default function Page() {
                     </picture>
                   </span>
                 </a>
-                <a
-                  className="glass-card"
-                  href="/what-we-build.html"
-                  data-intro=""
-                >
+                <a className="glass-card" href="/what-we-build/" data-intro="">
                   <div>
                     <span className="num">{"03 / 03"}</span>
                     <h3>{"Developments"}</h3>
@@ -180,7 +168,7 @@ export default function Page() {
               <i></i>
               {"Scroll to explore"}
             </span>
-            <a className="mono" href="/contact.html">
+            <a className="mono" href="/contact/">
               {"Start your enquiry ↗"}
             </a>
           </div>
@@ -356,7 +344,7 @@ export default function Page() {
                   {" kinder to the planet."}
                 </h2>
               </div>
-              <a className="text-link" href="/why-ires.html" data-reveal="">
+              <a className="text-link" href="/why-ires/" data-reveal="">
                 {"Why IRES? "}
                 <span className="arr">
                   <svg
@@ -535,7 +523,7 @@ export default function Page() {
               </div>
               <a
                 className="text-link"
-                href="/how-we-create-value.html"
+                href="/how-we-create-value/"
                 data-reveal=""
               >
                 {"All services "}
@@ -558,7 +546,7 @@ export default function Page() {
             </div>
             <ul className="svc-list" data-stagger="">
               <li>
-                <a href="/how-we-create-value.html">
+                <a href="/how-we-create-value/">
                   <span className="thumb">
                     <picture>
                       <source
@@ -598,7 +586,7 @@ export default function Page() {
                 </a>
               </li>
               <li>
-                <a href="/how-we-create-value.html#energy">
+                <a href="/how-we-create-value/#energy">
                   <span className="thumb">
                     <picture>
                       <source
@@ -638,7 +626,7 @@ export default function Page() {
                 </a>
               </li>
               <li>
-                <a href="/how-we-create-value.html#water">
+                <a href="/how-we-create-value/#water">
                   <span className="thumb">
                     <picture>
                       <source
@@ -678,7 +666,7 @@ export default function Page() {
                 </a>
               </li>
               <li>
-                <a href="/how-we-create-value.html#sanitation">
+                <a href="/how-we-create-value/#sanitation">
                   <span className="thumb">
                     <picture>
                       <source
@@ -714,7 +702,7 @@ export default function Page() {
                 </a>
               </li>
               <li>
-                <a href="/how-we-create-value.html#design">
+                <a href="/how-we-create-value/#design">
                   <span className="thumb">
                     <picture>
                       <source
@@ -750,7 +738,7 @@ export default function Page() {
                 </a>
               </li>
               <li>
-                <a href="/how-we-create-value.html#decor">
+                <a href="/how-we-create-value/#decor">
                   <span className="thumb">
                     <picture>
                       <source
@@ -786,7 +774,7 @@ export default function Page() {
                 </a>
               </li>
               <li>
-                <a href="/financing.html">
+                <a href="/financing/">
                   <span className="thumb">
                     <picture>
                       <source
@@ -826,7 +814,7 @@ export default function Page() {
                 </a>
               </li>
               <li>
-                <a href="/what-we-build.html">
+                <a href="/what-we-build/">
                   <span className="thumb">
                     <picture>
                       <source
@@ -903,7 +891,7 @@ export default function Page() {
                     "Whether for an individual family or an institutional master plan, IRES delivers end-to-end design and construction with unified accountability."
                   }
                 </p>
-                <a className="text-link" href="/what-we-build.html">
+                <a className="text-link" href="/what-we-build/">
                   {"What we build "}
                   <span className="arr">
                     <svg
@@ -1081,7 +1069,7 @@ export default function Page() {
                   }
                 </p>
               </div>
-              <a className="text-link" href="/financing.html" data-reveal="">
+              <a className="text-link" href="/financing/" data-reveal="">
                 {"Financing "}
                 <span className="arr">
                   <svg
@@ -1206,7 +1194,7 @@ export default function Page() {
                 data-reveal=""
                 style={{ marginTop: "1.6rem" } as CSSProperties}
               >
-                <a className="text-link" href="/about.html">
+                <a className="text-link" href="/about/">
                   {"About IRES "}
                   <span className="arr">
                     <svg

@@ -11,7 +11,7 @@ npm ci
 npm run dev
 ```
 
-Open http://127.0.0.1:3000. Both clean development routes and the existing `.html` links work in development.
+Open http://127.0.0.1:3000. Navigation uses clean routes such as `/contact/` and `/about/`. Old `.html` development URLs redirect to the clean routes.
 
 ## Source
 
@@ -40,7 +40,7 @@ The production build creates `out/`. To inspect the exact deployment locally:
 python -m http.server 4317 --bind 127.0.0.1 --directory out
 ```
 
-Next.js static export produces `.html` pages compatible with the existing S3 hosting and bookmarks. The app uses React components and bundled TypeScript; generated HTML is build output only. No Node.js server is needed on AWS.
+Next.js exports directory index pages such as `out/contact/index.html`, served at `/contact/` by the existing S3 website index configuration. Links, canonical URLs, structured data and the sitemap use clean URLs. The automatic postbuild step adds compatibility redirects from old `.html` URLs and preserves campaign queries and fragments in JavaScript-enabled browsers. The app uses React components and bundled TypeScript; generated HTML is build output only. No Node.js server is needed on AWS.
 
 ## Backend contracts
 
@@ -50,6 +50,6 @@ Email confirmation still uses POST to `https://api-crm.iresglobal.com/api/auth/c
 
 ## Deployment
 
-The GitHub Actions workflow installs locked dependencies, checks TypeScript and contracts, builds Next.js, validates the export, and uploads only `out/` to the existing S3 bucket. Fingerprinted Next.js assets receive immutable caching; pages and crawling files revalidate. Existing hashed chunks are retained for visitors with open pages.
+The GitHub Actions workflow installs locked dependencies, checks TypeScript and contracts, builds Next.js and legacy redirect pages, validates the export, and uploads only `out/` to the existing S3 bucket. Fingerprinted Next.js assets receive immutable caching; pages and crawling files revalidate. Existing hashed chunks are retained for visitors with open pages.
 
 Fonts load from Google Fonts. GSAP and Lenis are bundled from npm, with reduced-motion and readable static fallbacks. Photography is illustrative reference photography, not a claim that the buildings shown are IRES projects.

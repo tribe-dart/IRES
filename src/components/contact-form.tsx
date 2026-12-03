@@ -211,7 +211,7 @@ export function ContactForm() {
           <input {...attrs("consent")} type="checkbox" value="yes" required />
           <span>
             I agree that IRES may contact me about my enquiry. Read our{" "}
-            <a href="/privacy.html">privacy policy</a>.
+            <a href="/privacy/">privacy policy</a>.
           </span>
         </label>
       </Field>

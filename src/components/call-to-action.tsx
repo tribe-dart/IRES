@@ -33,7 +33,7 @@ export function CallToAction() {
           </p>
         </div>
         <div className="btn-row on-dark" data-reveal="">
-          <a className="btn btn-primary" href="/contact.html">
+          <a className="btn btn-primary" href="/contact/">
             {"Let’s build your home "}
             <span className="arr">
               <svg

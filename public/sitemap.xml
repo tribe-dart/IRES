@@ -6,42 +6,42 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://iresglobal.com/privacy.html</loc>
+    <loc>https://iresglobal.com/privacy/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://iresglobal.com/cookie-policy.html</loc>
+    <loc>https://iresglobal.com/cookie-policy/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://iresglobal.com/why-ires.html</loc>
+    <loc>https://iresglobal.com/why-ires/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://iresglobal.com/how-we-create-value.html</loc>
+    <loc>https://iresglobal.com/how-we-create-value/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://iresglobal.com/what-we-build.html</loc>
+    <loc>https://iresglobal.com/what-we-build/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://iresglobal.com/financing.html</loc>
+    <loc>https://iresglobal.com/financing/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://iresglobal.com/about.html</loc>
+    <loc>https://iresglobal.com/about/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://iresglobal.com/contact.html</loc>
+    <loc>https://iresglobal.com/contact/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

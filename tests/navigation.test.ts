@@ -20,13 +20,17 @@ test("all legacy bookmarks preserve campaign attribution and fragment destinatio
     "/?utm_source=test",
   );
   assert.equal(legacyDestination("https://iresglobal.com/#unknown"), null);
+  assert.equal(
+    legacyDestination("https://iresglobal.com/index.html?utm_source=old#main"),
+    "/?utm_source=old#main",
+  );
 });
 
 test("campaign links preserve existing parameters and leave external links alone", () => {
   const current = "https://iresglobal.com/?utm_source=mail&utm_campaign=homes";
   assert.equal(
-    campaignLink("/contact.html?utm_source=existing#main", current),
-    "/contact.html?utm_source=existing&utm_campaign=homes#main",
+    campaignLink("/contact/?utm_source=existing#main", current),
+    "/contact/?utm_source=existing&utm_campaign=homes#main",
   );
   assert.equal(
     campaignLink("https://wa.me/233209669000", current),

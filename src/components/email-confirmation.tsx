@@ -53,7 +53,7 @@ export function EmailConfirmation() {
           message: `Hello${name ? `, ${name}` : ""}. You are signed in. Open the CRM, or stay on the website.`,
           success: true,
         });
-        window.history.replaceState({}, "", "/confirm.html");
+        window.history.replaceState({}, "", "/confirm/");
       })
       .catch((error: unknown) =>
         setState({
@@ -72,7 +72,7 @@ export function EmailConfirmation() {
           <a className="btn btn-primary" href="https://crm.iresglobal.com">
             Go to the CRM
           </a>
-          <a className="btn btn-ghost" href="/index.html">
+          <a className="btn btn-ghost" href="/">
             Stay on the website
           </a>
         </div>

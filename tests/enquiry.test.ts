@@ -21,7 +21,7 @@ function payload() {
     data.set(key, value);
   return enquiryPayload(
     data,
-    "https://iresglobal.com/contact.html?utm_source=test&utm_medium=email&utm_campaign=homes",
+    "https://iresglobal.com/contact/?utm_source=test&utm_medium=email&utm_campaign=homes",
   );
 }
 
@@ -46,7 +46,7 @@ test("the form retains the original endpoint and complete JSON request contract"
       consent: true,
       consentVersion: "2026-11-v1",
       website: "",
-      sourcePage: "/contact.html",
+      sourcePage: "/contact/",
       utm: { utm_source: "test", utm_medium: "email", utm_campaign: "homes" },
     });
     return Response.json({ id: "mock-enquiry" }, { status: 201 });

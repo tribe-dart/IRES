@@ -7,5 +7,5 @@ export const metadata: Metadata = {
 };
 // Public account signup remains closed, matching the existing website.
 export default function Page() {
-  return <LegacyRedirect destination="/index.html" />;
+  return <LegacyRedirect destination="/" />;
 }

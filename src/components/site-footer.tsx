@@ -28,7 +28,7 @@ export function SiteFooter() {
           <ul className="footer-links">
             {navigation.map((item) => (
               <li key={item.slug}>
-                <a href={`/${item.slug}.html`}>{item.label}</a>
+                <a href={`/${item.slug}/`}>{item.label}</a>
               </li>
             ))}
           </ul>
@@ -48,8 +48,8 @@ export function SiteFooter() {
             {"Innovative Rammed Earth Solutions. Earth becomes home."}
           </p>
           <nav className="mono" aria-label="Legal">
-            <a href="/privacy.html">{"Privacy"}</a>
-            <a href="/cookie-policy.html">{"Cookie policy"}</a>
+            <a href="/privacy/">{"Privacy"}</a>
+            <a href="/cookie-policy/">{"Cookie policy"}</a>
           </nav>
         </div>
       </div>

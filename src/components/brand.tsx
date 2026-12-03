@@ -1,6 +1,6 @@
 export function Brand() {
   return (
-    <a className="brand" href="/index.html" aria-label="IRES home">
+    <a className="brand" href="/" aria-label="IRES home">
       <span className="brand-mark">
         <img src="/assets/logo/ires-icon.svg" alt="" width={24} height={24} />
       </span>

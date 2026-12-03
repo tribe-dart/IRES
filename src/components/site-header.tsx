@@ -92,7 +92,7 @@ export function SiteHeader({ active }: { active: string }) {
               {navigation.map((item) => (
                 <li key={item.slug}>
                   <a
-                    href={`/${item.slug}.html`}
+                    href={`/${item.slug}/`}
                     aria-current={active === item.slug ? "page" : undefined}
                   >
                     <span data-t={item.label}>{item.label}</span>
@@ -100,7 +100,7 @@ export function SiteHeader({ active }: { active: string }) {
                 </li>
               ))}
             </ul>
-            <a className="btn btn-primary btn-sm" href="/contact.html">
+            <a className="btn btn-primary btn-sm" href="/contact/">
               Let’s build your home
             </a>
           </nav>
@@ -123,7 +123,7 @@ export function SiteHeader({ active }: { active: string }) {
           {navigation.map((item) => (
             <li key={item.slug}>
               <a
-                href={`/${item.slug}.html`}
+                href={`/${item.slug}/`}
                 aria-current={active === item.slug ? "page" : undefined}
                 onClick={close}
               >
@@ -132,7 +132,7 @@ export function SiteHeader({ active }: { active: string }) {
             </li>
           ))}
         </ul>
-        <a className="btn btn-primary" href="/contact.html" onClick={close}>
+        <a className="btn btn-primary" href="/contact/" onClick={close}>
           Let’s build your home
         </a>
         <p className="mono">

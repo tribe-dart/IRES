@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
+import vm from "node:vm";
 
 const root = path.resolve("out");
 const pages = [
@@ -21,7 +22,9 @@ const pages = [
 ];
 let links = 0;
 for (const page of pages) {
-  const file = `${page}.html`;
+  const file = ["index", "404"].includes(page)
+    ? `${page}.html`
+    : `${page}/index.html`;
   const html = fs.readFileSync(path.join(root, file), "utf8");
   assert.equal(
     (html.match(/<h1\b/g) || []).length,
@@ -41,16 +44,23 @@ for (const page of pages) {
     );
   if (!["account", "confirm", "ways-to-own", "404", "thank-you"].includes(page))
     assert(
-      html.includes(`https://iresglobal.com/${page === "index" ? "" : file}`),
+      html.includes(
+        `https://iresglobal.com/${page === "index" ? "" : page + "/"}`,
+      ),
       `${file}: canonical URL`,
     );
   for (const match of html.matchAll(/(?:href|src|srcSet)="([^"]+)"/g)) {
     const href = match[1].replaceAll("&amp;", "&");
     if (/^(?:https?:|tel:|mailto:|data:)/.test(href)) continue;
+    assert(
+      !/\.html(?:[?#]|$)/.test(href),
+      `${file}: visible link still uses .html: ${href}`,
+    );
     const url = new URL(href, `https://iresglobal.com/${file}`);
     const target = path.join(
       root,
-      decodeURIComponent(url.pathname).replace(/^\//, "") || "index.html",
+      (decodeURIComponent(url.pathname).replace(/^\//, "") || "") +
+        (url.pathname.endsWith("/") ? "index.html" : ""),
     );
     assert(fs.existsSync(target), `${file}: missing ${href}`);
     if (url.hash && target.endsWith(".html"))
@@ -63,7 +73,10 @@ for (const page of pages) {
     links++;
   }
 }
-const financing = fs.readFileSync(path.join(root, "financing.html"), "utf8");
+const financing = fs.readFileSync(
+  path.join(root, "financing/index.html"),
+  "utf8",
+);
 const options = [
   ...financing.matchAll(
     /<article class="finance-card[^>]*>[\s\S]*?<h3>([^<]+)<\/h3>/g,
@@ -75,7 +88,7 @@ assert.deepEqual(options, [
   "Milestone billing",
   "Mortgage with banking partners",
 ]);
-const form = fs.readFileSync(path.join(root, "contact.html"), "utf8");
+const form = fs.readFileSync(path.join(root, "contact/index.html"), "utf8");
 assert(
   /<button(?=[^>]*type="submit")(?=[^>]*\bdisabled)[^>]*>/.test(form),
   "The React submit button must stay disabled until its handler is ready",
@@ -98,6 +111,34 @@ for (const field of [
   assert(form.includes(`name="${field}"`), `Missing field ${field}`);
 assert(!fs.existsSync(path.join(root, ".env")));
 assert(!fs.existsSync(path.join(root, "infra")));
+for (const page of pages.filter((page) => !["index", "404"].includes(page))) {
+  const alias = fs.readFileSync(path.join(root, `${page}.html`), "utf8");
+  const destination =
+    page === "ways-to-own"
+      ? "/financing/"
+      : page === "account"
+        ? "/"
+        : `/${page}/`;
+  const script = alias.match(/<script>([\s\S]*?)<\/script>/)?.[1];
+  assert(script, `Missing legacy redirect for ${page}`);
+  let redirected;
+  const location = {
+    search: "?utm_source=old",
+    hash: "#section",
+    replace(value) {
+      redirected = value;
+    },
+  };
+  vm.runInNewContext(script, { window: { location } });
+  assert.equal(
+    redirected,
+    `${destination}?utm_source=old#section`,
+    `Lost query or hash in ${page} redirect`,
+  );
+}
+assert(
+  !fs.readFileSync(path.join(root, "sitemap.xml"), "utf8").includes(".html"),
+);
 console.log(
   `Verified ${pages.length} Next.js pages, ${links} local links/assets, finance order and enquiry form contract.`,
 );

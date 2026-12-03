@@ -8,7 +8,8 @@
     "build": "next build",
     "typecheck": "tsc --noEmit",
     "test": "node --experimental-strip-types --test tests/*.test.ts",
-    "check:export": "node tools/check-export.mjs"
+    "check:export": "node tools/check-export.mjs",
+    "postbuild": "node tools/prepare-export.mjs"
   },
   "dependencies": {
     "gsap": "^3.13.0",

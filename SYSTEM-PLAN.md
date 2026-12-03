@@ -1,5 +1,9 @@
 # IRES System Plan
 
+## Clean page URLs — 3 December 2026
+
+Navigation, canonical URLs, structured data and the sitemap now use clean directory URLs such as `/contact/` and `/about/`. Next.js exports each route as a directory index page. The existing S3 bucket index configuration already supports this layout, so no backend or infrastructure change is needed. A postbuild step emits old `.html` redirect pages that preserve campaign queries and fragments. Older frontend descriptions below are historical.
+
 ## Current frontend — Next.js migration, 3 December 2026
 
 The frontend is now a Next.js App Router application with strict TypeScript, native TSX pages and shared React components. `npm run build` exports production pages to `out/`, retaining the existing `.html` URLs on S3. The deployment workflow validates and uploads this build output only. The previous Python generator and standalone HTML/JavaScript frontend are superseded. Enquiry and email-confirmation endpoints, consent version and backend infrastructure are unchanged. The React enquiry form and typed API client replace DOM-based submission handlers. The historical implementation details below document the backend contracts and earlier frontend versions.

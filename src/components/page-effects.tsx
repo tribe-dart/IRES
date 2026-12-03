@@ -39,7 +39,7 @@ export function PageEffects({ home }: { home: boolean }) {
         trackEvent("whatsapp_click", { location });
       else if (href.startsWith("tel:")) trackEvent("phone_click", { location });
       else if (
-        /contact\.html/.test(href) ||
+        /^\/contact\/?(?:[?#]|$)/.test(href) ||
         element.dataset.analytics === "start_build_click"
       )
         trackEvent("start_build_click", { location });

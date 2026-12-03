@@ -8,32 +8,36 @@ export const navigation = [
 ] as const;
 
 export const legacyDestinations: Record<string, string> = {
-  "#why-ires": "why-ires.html",
-  "#how-we-create-value": "how-we-create-value.html",
-  "#what-we-build": "what-we-build.html",
-  "#ways-to-own": "financing.html",
-  "#about-ires": "about.html",
-  "#start": "contact.html",
-  "#why-rammed-earth": "why-ires.html",
-  "#solutions": "how-we-create-value.html",
-  "#who-we-build-for": "what-we-build.html",
-  "#finance": "financing.html",
-  "#about": "about.html",
-  "#our-philosophy": "about.html",
-  "#contact": "contact.html",
-  "#heritage": "about.html#heritage-title",
-  "#ghana": "about.html#ghana-title",
-  "#work": "what-we-build.html#trad-title",
-  "#process": "how-we-create-value.html#how-title",
-  "#problems": "why-ires.html#ghana-title",
-  "#closing-summary": "why-ires.html#partner-title",
+  "#why-ires": "/why-ires/",
+  "#how-we-create-value": "/how-we-create-value/",
+  "#what-we-build": "/what-we-build/",
+  "#ways-to-own": "/financing/",
+  "#about-ires": "/about/",
+  "#start": "/contact/",
+  "#why-rammed-earth": "/why-ires/",
+  "#solutions": "/how-we-create-value/",
+  "#who-we-build-for": "/what-we-build/",
+  "#finance": "/financing/",
+  "#about": "/about/",
+  "#our-philosophy": "/about/",
+  "#contact": "/contact/",
+  "#heritage": "/about/#heritage-title",
+  "#ghana": "/about/#ghana-title",
+  "#work": "/what-we-build/#trad-title",
+  "#process": "/how-we-create-value/#how-title",
+  "#problems": "/why-ires/#ghana-title",
+  "#closing-summary": "/why-ires/#partner-title",
 };
 
 export function legacyDestination(href: string): string | null {
   const current = new URL(href);
-  if (current.hash === "#top") return current.pathname + current.search;
+  const homepage = current.pathname === "/index.html" ? "/" : current.pathname;
+  if (current.hash === "#top") return homepage + current.search;
   const target = legacyDestinations[current.hash];
-  if (!target) return null;
+  if (!target)
+    return current.pathname === "/index.html"
+      ? "/" + current.search + current.hash
+      : null;
   const destination = new URL(target, current);
   destination.search = current.search;
   return destination.href;

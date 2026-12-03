@@ -20,10 +20,10 @@ export default function Page() {
               }
             </p>
             <div className="btn-row">
-              <a className="btn btn-primary" href="/index.html">
+              <a className="btn btn-primary" href="/">
                 {"Return home"}
               </a>
-              <a className="btn btn-ghost" href="/contact.html">
+              <a className="btn btn-ghost" href="/contact/">
                 {"Contact IRES"}
               </a>
             </div>

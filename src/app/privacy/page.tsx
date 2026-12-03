@@ -185,7 +185,7 @@ export default function Page() {
               {
                 " Our website is privacy-first. We use cookieless analytics and do not set tracking or advertising cookies. For more details, see our "
               }
-              <a href="/cookie-policy.html">{"Cookie policy"}</a>
+              <a href="/cookie-policy/">{"Cookie policy"}</a>
               {". "}
             </p>
           </div>

@@ -3,8 +3,8 @@ import { LegacyRedirect } from "@/components/legacy-redirect";
 
 export const metadata: Metadata = {
   title: "Financing | IRES",
-  alternates: { canonical: "https://iresglobal.com/financing.html" },
+  alternates: { canonical: "https://iresglobal.com/financing/" },
 };
 export default function Page() {
-  return <LegacyRedirect destination="/financing.html" />;
+  return <LegacyRedirect destination="/financing/" />;
 }

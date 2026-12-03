@@ -121,7 +121,7 @@
   "why-ires": {
     "title": "Why IRES? | Rammed Earth Homes in Ghana",
     "description": "Discover the benefits of engineered rammed earth and how IRES solves the challenges of building a home in Ghana.",
-    "canonical": "https://iresglobal.com/why-ires.html",
+    "canonical": "https://iresglobal.com/why-ires/",
     "schema": {
       "@context": "https://schema.org",
       "@graph": [
@@ -215,8 +215,8 @@
         },
         {
           "@type": "WebPage",
-          "@id": "https://iresglobal.com/why-ires.html#webpage",
-          "url": "https://iresglobal.com/why-ires.html",
+          "@id": "https://iresglobal.com/why-ires/#webpage",
+          "url": "https://iresglobal.com/why-ires/",
           "name": "Why IRES? | Rammed Earth Homes in Ghana",
           "description": "Discover the benefits of engineered rammed earth and how IRES solves the challenges of building a home in Ghana.",
           "inLanguage": "en-GH",
@@ -240,7 +240,7 @@
   "how-we-create-value": {
     "title": "How We Create Value | IRES",
     "description": "Explore IRES construction, solar energy, water, sanitation, design, interiors and landscaping, delivered by one accountable team.",
-    "canonical": "https://iresglobal.com/how-we-create-value.html",
+    "canonical": "https://iresglobal.com/how-we-create-value/",
     "schema": {
       "@context": "https://schema.org",
       "@graph": [
@@ -334,8 +334,8 @@
         },
         {
           "@type": "WebPage",
-          "@id": "https://iresglobal.com/how-we-create-value.html#webpage",
-          "url": "https://iresglobal.com/how-we-create-value.html",
+          "@id": "https://iresglobal.com/how-we-create-value/#webpage",
+          "url": "https://iresglobal.com/how-we-create-value/",
           "name": "How We Create Value | IRES",
           "description": "Explore IRES construction, solar energy, water, sanitation, design, interiors and landscaping, delivered by one accountable team.",
           "inLanguage": "en-GH",
@@ -359,7 +359,7 @@
   "what-we-build": {
     "title": "What We Build | IRES",
     "description": "Explore rammed earth homes, commercial and institutional buildings, and sustainable community developments with IRES.",
-    "canonical": "https://iresglobal.com/what-we-build.html",
+    "canonical": "https://iresglobal.com/what-we-build/",
     "schema": {
       "@context": "https://schema.org",
       "@graph": [
@@ -453,8 +453,8 @@
         },
         {
           "@type": "WebPage",
-          "@id": "https://iresglobal.com/what-we-build.html#webpage",
-          "url": "https://iresglobal.com/what-we-build.html",
+          "@id": "https://iresglobal.com/what-we-build/#webpage",
+          "url": "https://iresglobal.com/what-we-build/",
           "name": "What We Build | IRES",
           "description": "Explore rammed earth homes, commercial and institutional buildings, and sustainable community developments with IRES.",
           "inLanguage": "en-GH",
@@ -478,7 +478,7 @@
   "financing": {
     "title": "Financing | IRES",
     "description": "Explore developer finance, interest-free payment plans, milestone billing and mortgages with banking partners for your IRES home.",
-    "canonical": "https://iresglobal.com/financing.html",
+    "canonical": "https://iresglobal.com/financing/",
     "schema": {
       "@context": "https://schema.org",
       "@graph": [
@@ -572,8 +572,8 @@
         },
         {
           "@type": "WebPage",
-          "@id": "https://iresglobal.com/financing.html#webpage",
-          "url": "https://iresglobal.com/financing.html",
+          "@id": "https://iresglobal.com/financing/#webpage",
+          "url": "https://iresglobal.com/financing/",
           "name": "Financing | IRES",
           "description": "Explore developer finance, interest-free payment plans, milestone billing and mortgages with banking partners for your IRES home.",
           "inLanguage": "en-GH",
@@ -597,7 +597,7 @@
   "about": {
     "title": "About IRES | Innovative Rammed Earth Solutions",
     "description": "Meet IRES and discover our values, engineering approach and the heritage of earth building in Ghana and beyond.",
-    "canonical": "https://iresglobal.com/about.html",
+    "canonical": "https://iresglobal.com/about/",
     "schema": {
       "@context": "https://schema.org",
       "@graph": [
@@ -691,8 +691,8 @@
         },
         {
           "@type": "WebPage",
-          "@id": "https://iresglobal.com/about.html#webpage",
-          "url": "https://iresglobal.com/about.html",
+          "@id": "https://iresglobal.com/about/#webpage",
+          "url": "https://iresglobal.com/about/",
           "name": "About IRES | Innovative Rammed Earth Solutions",
           "description": "Meet IRES and discover our values, engineering approach and the heritage of earth building in Ghana and beyond.",
           "inLanguage": "en-GH",
@@ -716,7 +716,7 @@
   "contact": {
     "title": "Contact IRES | Start Your Build",
     "description": "Tell IRES about your land and your plans. Contact our team in Accra, Ghana, to start your rammed earth home or development.",
-    "canonical": "https://iresglobal.com/contact.html",
+    "canonical": "https://iresglobal.com/contact/",
     "schema": {
       "@context": "https://schema.org",
       "@graph": [
@@ -810,8 +810,8 @@
         },
         {
           "@type": "WebPage",
-          "@id": "https://iresglobal.com/contact.html#webpage",
-          "url": "https://iresglobal.com/contact.html",
+          "@id": "https://iresglobal.com/contact/#webpage",
+          "url": "https://iresglobal.com/contact/",
           "name": "Contact IRES | Start Your Build",
           "description": "Tell IRES about your land and your plans. Contact our team in Accra, Ghana, to start your rammed earth home or development.",
           "inLanguage": "en-GH",
@@ -835,28 +835,28 @@
   "privacy": {
     "title": "Privacy Policy | IRES",
     "description": "Innovative Rammed Earth Solutions, Accra, Ghana.",
-    "canonical": "https://iresglobal.com/privacy.html",
+    "canonical": "https://iresglobal.com/privacy/",
     "schema": null,
     "noindex": false
   },
   "cookie-policy": {
     "title": "Cookie Policy | IRES",
     "description": "Innovative Rammed Earth Solutions, Accra, Ghana.",
-    "canonical": "https://iresglobal.com/cookie-policy.html",
+    "canonical": "https://iresglobal.com/cookie-policy/",
     "schema": null,
     "noindex": false
   },
   "thank-you": {
     "title": "Thank You | IRES",
     "description": "Innovative Rammed Earth Solutions, Accra, Ghana.",
-    "canonical": "https://iresglobal.com/thank-you.html",
+    "canonical": "https://iresglobal.com/thank-you/",
     "schema": null,
     "noindex": true
   },
   "404": {
     "title": "Page Not Found | IRES",
     "description": "Innovative Rammed Earth Solutions, Accra, Ghana.",
-    "canonical": "https://iresglobal.com/404.html",
+    "canonical": "https://iresglobal.com/404/",
     "schema": null,
     "noindex": true
   }
