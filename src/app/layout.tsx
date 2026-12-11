@@ -1,16 +1,41 @@
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
+import localFont from "next/font/local";
 import "./globals.css";
+import "./chrome.css";
+
+const archivo = localFont({
+  src: "./fonts/Archivo-Variable.woff2",
+  variable: "--font-archivo",
+  display: "swap",
+  weight: "100 900",
+  declarations: [{ prop: "font-stretch", value: "62.5% 125%" }],
+});
+const inter = localFont({
+  src: "./fonts/Inter-Variable.woff2",
+  variable: "--font-inter",
+  display: "swap",
+  weight: "100 900",
+});
+const mono = localFont({
+  src: "./fonts/JetBrainsMono-Variable.woff2",
+  variable: "--font-jetbrains",
+  display: "swap",
+  weight: "100 800",
+});
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://iresglobal.com"),
   icons: { icon: "/assets/logo/ires-icon.svg" },
 };
-export const viewport: Viewport = { themeColor: "#21160e" };
+export const viewport: Viewport = { themeColor: "#f1f2f3" };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="en-GH" className="js">
+    <html
+      lang="en-GH"
+      className={`js ${archivo.variable} ${inter.variable} ${mono.variable}`}
+    >
       <head>
         <noscript>
           <style>{`
@@ -21,16 +46,6 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           html.js .site-header .brand-name b, html.js .site-header .nav-links a { color: var(--ink); }
         `}</style>
         </noscript>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link
-          rel="preconnect"
-          href="https://fonts.gstatic.com"
-          crossOrigin="anonymous"
-        />
-        <link
-          rel="stylesheet"
-          href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap"
-        />
       </head>
       <body>{children}</body>
     </html>

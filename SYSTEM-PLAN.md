@@ -1,5 +1,9 @@
 # IRES System Plan
 
+## Chrome presentation update — 11 December 2026
+
+The site now uses a Matryvo-inspired, compact desktop homepage, chrome/platinum surfaces, clay framing and orange actions. Residential, Commercial & Institutional and Developments open focused routes with distinct, clearly disclosed AI-generated architectural concepts. The original atmospheric homepage photograph is retained as material inspiration; the enquiry call-to-action uses a separate interior reference. Fonts are self-hosted, continuous scroll animation libraries have been removed, and motion is limited to CSS and one reveal observer. Clean URL redirects remain supported. The enquiry form, typed API client, consent version, confirmation component and backend infrastructure are unchanged.
+
 ## Clean page URLs — 3 December 2026
 
 Navigation, canonical URLs, structured data and the sitemap now use clean directory URLs such as `/contact/` and `/about/`. Next.js exports each route as a directory index page. The existing S3 bucket index configuration already supports this layout, so no backend or infrastructure change is needed. A postbuild step emits old `.html` redirect pages that preserve campaign queries and fragments. Older frontend descriptions below are historical.

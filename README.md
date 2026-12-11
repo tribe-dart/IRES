@@ -52,4 +52,6 @@ Email confirmation still uses POST to `https://api-crm.iresglobal.com/api/auth/c
 
 The GitHub Actions workflow installs locked dependencies, checks TypeScript and contracts, builds Next.js and legacy redirect pages, validates the export, and uploads only `out/` to the existing S3 bucket. Fingerprinted Next.js assets receive immutable caching; pages and crawling files revalidate. Existing hashed chunks are retained for visitors with open pages.
 
-Fonts load from Google Fonts. GSAP and Lenis are bundled from npm, with reduced-motion and readable static fallbacks. Photography is illustrative reference photography, not a claim that the buildings shown are IRES projects.
+The chrome redesign uses self-hosted Archivo, Inter and JetBrains Mono fonts, with their font licences in `src/app/fonts/`. The desktop homepage is a compact choice screen with a persistent service ticker and links to `/residential/`, `/commercial/` and `/developments/`. Short screens, mobile devices and browser zoom can scroll naturally. Motion uses CSS for the brand seal and ticker and a shared reveal observer for inner pages; reduced-motion settings are respected. GSAP and Lenis have been removed.
+
+The three building-type images are AI-generated architectural concepts, with visible disclosures on the homepage, overview and destination pages. They are not completed IRES projects. Responsive WebP versions live in `public/assets/img/concepts/`. The atmospheric homepage and enquiry-section photographs are illustrative material references.

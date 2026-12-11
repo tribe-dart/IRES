@@ -8,15 +8,12 @@ import { navigation } from "@/lib/navigation";
 export function SiteHeader({ active }: { active: string }) {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
-  const [progress, setProgress] = useState(0);
   const toggle = useRef<HTMLButtonElement>(null);
   const menu = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     const update = () => {
       setScrolled(window.scrollY > 20);
-      const max = document.documentElement.scrollHeight - window.innerHeight;
-      setProgress(max > 0 ? Math.min(1, window.scrollY / max) : 0);
     };
     update();
     window.addEventListener("scroll", update, { passive: true });
@@ -79,11 +76,6 @@ export function SiteHeader({ active }: { active: string }) {
       <a className="skip-link" href="#main">
         Skip to content
       </a>
-      <div
-        className="progress"
-        aria-hidden="true"
-        style={{ transform: `scaleX(${progress})` }}
-      />
       <header className={`site-header${scrolled ? " is-scrolled" : ""}`}>
         <div className="shell header-inner">
           <Brand />

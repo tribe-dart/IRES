@@ -859,5 +859,59 @@
     "canonical": "https://iresglobal.com/404/",
     "schema": null,
     "noindex": true
+  },
+  "residential": {
+    "title": "Rammed Earth Homes & Villas in Ghana | IRES",
+    "description": "Private rammed-earth homes and villas in Ghana, with architecture, construction, solar, water and interiors from one accountable team.",
+    "canonical": "https://iresglobal.com/residential/",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": "https://iresglobal.com/residential/#webpage",
+      "url": "https://iresglobal.com/residential/",
+      "name": "Rammed Earth Homes & Villas in Ghana | IRES",
+      "description": "Private rammed-earth homes and villas in Ghana, with architecture, construction, solar, water and interiors from one accountable team.",
+      "inLanguage": "en-GH",
+      "isPartOf": {
+        "@id": "https://iresglobal.com/#website"
+      }
+    },
+    "noindex": false
+  },
+  "commercial": {
+    "title": "Commercial & Institutional Buildings | IRES",
+    "description": "Purposeful rammed-earth schools, workplaces, hospitality and institutional buildings, with integrated design, construction and building systems.",
+    "canonical": "https://iresglobal.com/commercial/",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": "https://iresglobal.com/commercial/#webpage",
+      "url": "https://iresglobal.com/commercial/",
+      "name": "Commercial & Institutional Buildings | IRES",
+      "description": "Purposeful rammed-earth schools, workplaces, hospitality and institutional buildings, with integrated design, construction and building systems.",
+      "inLanguage": "en-GH",
+      "isPartOf": {
+        "@id": "https://iresglobal.com/#website"
+      }
+    },
+    "noindex": false
+  },
+  "developments": {
+    "title": "Rammed Earth Communities & Developments | IRES",
+    "description": "Master-planned rammed-earth neighbourhoods with coordinated homes, energy, water, sanitation and landscaping.",
+    "canonical": "https://iresglobal.com/developments/",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": "https://iresglobal.com/developments/#webpage",
+      "url": "https://iresglobal.com/developments/",
+      "name": "Rammed Earth Communities & Developments | IRES",
+      "description": "Master-planned rammed-earth neighbourhoods with coordinated homes, energy, water, sanitation and landscaping.",
+      "inLanguage": "en-GH",
+      "isPartOf": {
+        "@id": "https://iresglobal.com/#website"
+      }
+    },
+    "noindex": false
   }
 }

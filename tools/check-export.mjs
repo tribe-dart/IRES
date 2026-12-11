@@ -9,6 +9,9 @@ const pages = [
   "why-ires",
   "how-we-create-value",
   "what-we-build",
+  "residential",
+  "commercial",
+  "developments",
   "financing",
   "about",
   "contact",
@@ -49,28 +52,36 @@ for (const page of pages) {
       ),
       `${file}: canonical URL`,
     );
-  for (const match of html.matchAll(/(?:href|src|srcSet)="([^"]+)"/g)) {
-    const href = match[1].replaceAll("&amp;", "&");
-    if (/^(?:https?:|tel:|mailto:|data:)/.test(href)) continue;
-    assert(
-      !/\.html(?:[?#]|$)/.test(href),
-      `${file}: visible link still uses .html: ${href}`,
-    );
-    const url = new URL(href, `https://iresglobal.com/${file}`);
-    const target = path.join(
-      root,
-      (decodeURIComponent(url.pathname).replace(/^\//, "") || "") +
-        (url.pathname.endsWith("/") ? "index.html" : ""),
-    );
-    assert(fs.existsSync(target), `${file}: missing ${href}`);
-    if (url.hash && target.endsWith(".html"))
+  for (const match of html.matchAll(/(href|src|srcSet)="([^"]+)"/g)) {
+    const candidates =
+      match[1].toLowerCase() === "srcset"
+        ? match[2]
+            .split(",")
+            .map((candidate) => candidate.trim().split(/\s+/)[0])
+        : [match[2]];
+    for (const candidate of candidates) {
+      const href = candidate.replaceAll("&amp;", "&");
+      if (/^(?:https?:|tel:|mailto:|data:)/.test(href)) continue;
       assert(
-        fs
-          .readFileSync(target, "utf8")
-          .includes(`id="${decodeURIComponent(url.hash.slice(1))}"`),
-        `${file}: missing anchor ${href}`,
+        !/\.html(?:[?#]|$)/.test(href),
+        `${file}: visible link still uses .html: ${href}`,
       );
-    links++;
+      const url = new URL(href, `https://iresglobal.com/${file}`);
+      const target = path.join(
+        root,
+        (decodeURIComponent(url.pathname).replace(/^\//, "") || "") +
+          (url.pathname.endsWith("/") ? "index.html" : ""),
+      );
+      assert(fs.existsSync(target), `${file}: missing ${href}`);
+      if (url.hash && target.endsWith(".html"))
+        assert(
+          fs
+            .readFileSync(target, "utf8")
+            .includes(`id="${decodeURIComponent(url.hash.slice(1))}"`),
+          `${file}: missing anchor ${href}`,
+        );
+      links++;
+    }
   }
 }
 const financing = fs.readFileSync(
@@ -141,4 +152,28 @@ assert(
 );
 console.log(
   `Verified ${pages.length} Next.js pages, ${links} local links/assets, finance order and enquiry form contract.`,
+);
+
+const homepage = fs.readFileSync(path.join(root, "index.html"), "utf8");
+assert.equal(
+  (homepage.match(/<section\b/g) || []).length,
+  2,
+  "Homepage should stay compact",
+);
+for (const slug of ["residential", "commercial", "developments"])
+  assert(
+    homepage.includes(`href="/${slug}/"`),
+    `Missing direct ${slug} destination`,
+  );
+assert(
+  homepage.includes("Illustrative, not completed IRES projects."),
+  "Concept images need a clear disclosure",
+);
+assert(
+  !homepage.includes("Scroll to explore"),
+  "Compact homepage must not invite a long scroll",
+);
+assert(
+  !homepage.includes("fonts.googleapis.com"),
+  "Font loading should be local",
 );

@@ -45,5 +45,8 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+<url><loc>https://iresglobal.com/residential/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://iresglobal.com/commercial/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://iresglobal.com/developments/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>
 

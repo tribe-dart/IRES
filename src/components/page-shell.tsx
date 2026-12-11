@@ -6,17 +6,32 @@ import { PageEffects } from "./page-effects";
 export function PageShell({
   active,
   dark = false,
+  compact = false,
   children,
 }: {
   active: string;
   dark?: boolean;
+  compact?: boolean;
   children: ReactNode;
 }) {
   return (
-    <div className={dark ? "hero-dark-top" : undefined}>
+    <div
+      className={`site-frame${dark ? " hero-dark-top" : ""}${compact ? " home-frame" : ""}`}
+    >
       <SiteHeader active={active} />
       {children}
-      <SiteFooter />
+      {compact ? (
+        <footer className="compact-footer">
+          <span>Accra, Ghana · Building across West Africa</span>
+          <nav aria-label="Footer">
+            <a href="mailto:contact@iresglobal.com">Email IRES</a>
+            <a href="/privacy/">Privacy</a>
+            <a href="/cookie-policy/">Cookies</a>
+          </nav>
+        </footer>
+      ) : (
+        <SiteFooter />
+      )}
       <PageEffects home={active === "index"} />
     </div>
   );
