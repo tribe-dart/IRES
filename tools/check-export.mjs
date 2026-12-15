@@ -166,8 +166,8 @@ for (const slug of ["residential", "commercial", "developments"])
     `Missing direct ${slug} destination`,
   );
 assert(
-  homepage.includes("Illustrative, not completed IRES projects."),
-  "Concept images need a clear disclosure",
+  homepage.includes("Reference photographs · Not completed IRES projects."),
+  "Reference photographs need a clear disclosure",
 );
 assert(
   !homepage.includes("Scroll to explore"),

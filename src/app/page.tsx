@@ -1,6 +1,6 @@
 import { PageShell } from "@/components/page-shell";
 import { ValueTicker } from "@/components/value-ticker";
-import { ConceptImage } from "@/components/concept-image";
+import { BuildingImage } from "@/components/building-image";
 import { buildingTypes } from "@/lib/buildings";
 import { metadataFor, StructuredData } from "@/lib/page-metadata";
 import styles from "./home.module.css";
@@ -63,7 +63,7 @@ export default function Page() {
                 key={type.slug}
               >
                 <div className={styles.choiceImage}>
-                  <ConceptImage
+                  <BuildingImage
                     image={type.image}
                     alt={type.alt}
                     thumbnail
@@ -82,8 +82,8 @@ export default function Page() {
           </div>
         </section>
         <p className={styles.imageNote}>
-          AI-generated architectural concepts · Illustrative, not completed IRES
-          projects.
+          Reference photographs · Not completed IRES projects.{" "}
+          <a href="/what-we-build/#photo-credits">Photo credits</a>
         </p>
         <ValueTicker />
       </main>

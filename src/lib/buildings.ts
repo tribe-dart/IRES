@@ -4,7 +4,15 @@ export const buildingTypes = [
     title: "Residential",
     shortTitle: "A home of your own",
     image: "residential",
-    alt: "Architectural concept of a curved rammed-earth family home with a shaded veranda and tropical garden",
+    alt: "Earth-built teachers’ housing in Gando, Burkina Faso, with curved roofs and shaded entrances",
+    photo: {
+      title: "Teachers’ housing, Gando — Francis Kéré",
+      author: "GandoIT",
+      source:
+        "https://commons.wikimedia.org/wiki/File:Kere_teachers_accommodation.jpg",
+      license: "CC BY-SA 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+    },
     summary: "Private homes and villas, designed around your life.",
     headline: "Your home. Your way of living.",
     introduction:
@@ -33,7 +41,15 @@ export const buildingTypes = [
     title: "Commercial & institutional",
     shortTitle: "Space with a purpose",
     image: "commercial",
-    alt: "Architectural concept of a curved rammed-earth cultural centre with public gallery glazing and a generous entrance plaza",
+    alt: "Gando Primary School in Burkina Faso, with earth-brick walls beneath a raised metal roof",
+    photo: {
+      title: "Primary School, Gando — Francis Kéré",
+      author: "Schulbausteine",
+      source:
+        "https://commons.wikimedia.org/wiki/File:Primary_School_Gando.jpg",
+      license: "CC BY-SA 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+    },
     summary: "Schools, workplaces and places that bring people together.",
     headline: "Purposeful spaces. Lasting impact.",
     introduction:
@@ -62,7 +78,15 @@ export const buildingTypes = [
     title: "Developments",
     shortTitle: "A whole neighbourhood",
     image: "development",
-    alt: "Architectural concept of a planned neighbourhood of rammed-earth homes around landscaped streets and a shared green",
+    alt: "Homes and planted pedestrian spaces in the Vauban neighbourhood of Freiburg, Germany",
+    photo: {
+      title: "Vauban housing courts, Freiburg",
+      author: "Payton Chung",
+      source:
+        "https://commons.wikimedia.org/wiki/File:Vauban_housing_courts.jpg",
+      license: "CC BY 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+    },
     summary: "Connected homes, shared infrastructure and greener communities.",
     headline: "Homes belong to neighbourhoods.",
     introduction:

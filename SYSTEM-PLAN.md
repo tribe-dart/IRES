@@ -2,7 +2,7 @@
 
 ## Chrome presentation update — 11 December 2026
 
-The site now uses a Matryvo-inspired, compact desktop homepage, chrome/platinum surfaces, clay framing and orange actions. Residential, Commercial & Institutional and Developments open focused routes with distinct, clearly disclosed AI-generated architectural concepts. The original atmospheric homepage photograph is retained as material inspiration; the enquiry call-to-action uses a separate interior reference. Fonts are self-hosted, continuous scroll animation libraries have been removed, and motion is limited to CSS and one reveal observer. Clean URL redirects remain supported. The enquiry form, typed API client, consent version, confirmation component and backend infrastructure are unchanged.
+The site now uses a Matryvo-inspired, compact desktop homepage, chrome/platinum surfaces, clay framing and orange actions. Residential, Commercial & Institutional and Developments open focused routes with distinct, credited photographs of existing reference buildings. The original atmospheric homepage photograph is retained as material inspiration; the enquiry call-to-action uses a separate interior reference. Fonts are self-hosted, continuous scroll animation libraries have been removed, and motion is limited to CSS and one reveal observer. Clean URL redirects remain supported. The enquiry form, typed API client, consent version, confirmation component and backend infrastructure are unchanged.
 
 ## Clean page URLs — 3 December 2026
 

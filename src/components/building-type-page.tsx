@@ -1,6 +1,7 @@
+import { PhotoCredit } from "./photo-credit";
 import type { BuildingType } from "@/lib/buildings";
 import { PageShell } from "./page-shell";
-import { ConceptImage } from "./concept-image";
+import { BuildingImage } from "./building-image";
 import { CallToAction } from "./call-to-action";
 import { StructuredData } from "@/lib/page-metadata";
 
@@ -29,9 +30,11 @@ export function BuildingTypePage({ building }: { building: BuildingType }) {
             </div>
           </div>
           <figure>
-            <ConceptImage image={building.image} alt={building.alt} eager />
-            <figcaption className="concept-note">
-              AI-generated architectural concept · Not a completed IRES project
+            <BuildingImage image={building.image} alt={building.alt} eager />
+            <figcaption className="photo-note">
+              <PhotoCredit building={building} />
+              <br />
+              Reference building · Not an IRES project.
             </figcaption>
           </figure>
         </section>

@@ -1,5 +1,6 @@
+import { PhotoCredit } from "@/components/photo-credit";
 import { PageShell } from "@/components/page-shell";
-import { ConceptImage } from "@/components/concept-image";
+import { BuildingImage } from "@/components/building-image";
 import { CallToAction } from "@/components/call-to-action";
 import { buildingTypes } from "@/lib/buildings";
 import { metadataFor, StructuredData } from "@/lib/page-metadata";
@@ -34,7 +35,7 @@ export default function Page() {
                 className="building-preview-image"
                 aria-label={`Explore ${type.title}`}
               >
-                <ConceptImage image={type.image} alt={type.alt} />
+                <BuildingImage image={type.image} alt={type.alt} />
               </a>
               <div className="building-preview-copy">
                 <p className="eyebrow">{type.shortTitle}</p>
@@ -48,10 +49,18 @@ export default function Page() {
               </div>
             </article>
           ))}
-          <p className="concept-note">
-            AI-generated architectural concepts illustrate building types. They
-            are not photographs of completed IRES projects.
-          </p>
+          <div className="photo-note" id="photo-credits">
+            <p>
+              Reference photographs of existing buildings, not IRES projects.
+              Gando illustrates earth construction; Vauban illustrates shared
+              green spaces and neighbourhood planning.
+            </p>
+            {buildingTypes.map((type) => (
+              <p key={type.slug}>
+                <PhotoCredit building={type} />
+              </p>
+            ))}
+          </div>
         </section>
         <section className="shell material-reference" id="trad-title">
           <p className="eyebrow">Material tradition</p>
